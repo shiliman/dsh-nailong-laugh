@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Guan Yu song">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#232a33"/>
+  <path d="M40 10c-9 4-16 12-19 22l-4 14 8-3c9-4 15-11 18-20l3-10z" fill="none" stroke="#dfe6ee" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M22 42l-7 7" stroke="#dfe6ee" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="#49c6d8" stroke-width="2.6" stroke-linecap="round" fill="none">
+    <path d="M44 30c4 2 6 5 6 9"/>
+    <path d="M47 24c6 3 9 8 9 14"/>
+  </g>
+</svg>

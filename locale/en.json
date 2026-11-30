@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "title": "Nailong laugh",
+    "description": "When the assistant is praised and genuinely delighted, the window background briefly becomes the Nailong laugh video, with sound and picture together. The switch lives on its Settings page.",
+    "detail": "docs/DETAIL.md"
+  },
+  "settings": {
+    "title": "Nailong laugh",
+    "lead": "Play it when praise makes the assistant really happy",
+    "enabled": "Play when praised",
+    "preview": "Play once"
+  }
+}
