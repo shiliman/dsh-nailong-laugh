@@ -4,7 +4,7 @@
 
 和 `dsh-guanyu-song`（被骂时放关羽）是两个独立插件：触发情绪相反、内置素材不同、互不依赖，装不装对方都不影响。
 
-视频来源：[BV1auFZzaE4W](https://www.bilibili.com/video/BV1auFZzaE4W)，已下载进 `assets/nailong-laugh.mp4`（480×552 竖屏，15 秒，带音轨，约 555 KB）。
+视频来源：[BV1auFZzaE4W](https://www.bilibili.com/video/BV1auFZzaE4W)，已下载进 `assets/nailong-laugh.mp4`（480×552 竖屏，15 秒，带音轨，568,213 字节）。标题、UP 主以该 BV 号对应的 B 站页面为准；2026-11-30 用 B 站 DASH 接口取 480p 视频轨与最高码率音轨，`ffmpeg -c copy` 无损合并。视频版权归原作者与权利人所有，本仓库不主张任何权利；该文件不适用本仓库的 MIT 许可。
 
 ---
 
